@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Do It For Me",
+    "slug": "do-it-for-me",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "doitforme",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0f172a"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.doitforme",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "We need access to your microphone so you can speak your requests instead of typing."
+      }
+    },
+    "android": {
+      "package": "com.example.doitforme",
+      "permissions": ["RECORD_AUDIO"],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0f172a"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow Do It For Me to access your microphone."
+        }
+      ]
+    ]
+  }
+}
